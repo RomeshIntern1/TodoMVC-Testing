@@ -1,5 +1,5 @@
 # TodoMVC-Testing
-My GitHub TodoMVC-Testing
+My docs: add TodoMVC test plan and exploratory notes"
 # TodoMVC Manual Testing Activity
 
 ## Objective
